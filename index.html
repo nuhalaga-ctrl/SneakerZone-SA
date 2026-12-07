@@ -1,140 +1,266 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SneakerZone | GOOD KICKS MATTER.</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #fff;
-      color: #111;
-    }
-    header {
-      background: #080808;
-      color: white;
-      padding: 22px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo { font-size: 25px; font-weight: 900; letter-spacing: 1px; }
-    .logo span { color: #36d6c5; }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 22px;
-      font-size: 13px;
-    }
-    .hero {
-      background: #101414;
-      color: white;
-      padding: 100px 8%;
-      text-align: center;
-    }
-    .hero small { color: #36d6c5; letter-spacing: 4px; }
-    .hero h1 {
-      font-size: clamp(42px, 8vw, 76px);
-      margin: 22px 0;
-      font-weight: 900;
-    }
-    .hero p { color: #ccc; line-height: 1.7; }
-    .button {
-      display: inline-block;
-      background: #36d6c5;
-      color: #07100f;
-      padding: 15px 27px;
-      margin-top: 30px;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 3px;
-    }
-    .section { padding: 65px 7%; text-align: center; }
-    .section h2 { font-size: 32px; margin-bottom: 12px; }
-    .section p { color: #666; line-height: 1.7; }
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-top: 35px;
-    }
-    .product {
-      background: #f3f5f4;
-      padding: 38px 20px;
-      border: 1px solid #e7e7e7;
-    }
-    .product .symbol { font-size: 55px; margin-bottom: 18px; }
-    .product h3 { margin-bottom: 10px; }
-    .product p { font-size: 14px; }
-    .contact { background: #f3f5f4; }
-    footer {
-      background: #080808;
-      color: #aaa;
-      text-align: center;
-      padding: 28px 15px;
-      font-size: 13px;
-    }
-    @media(max-width: 600px) {
-      header { padding: 18px 5%; }
-      nav a { margin-left: 10px; font-size: 11px; }
-      .logo { font-size: 20px; }
-      .hero { padding: 75px 6%; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SneakerZone | Good Kicks Matter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background:#f7f7f3;
+  color:#111;
+  font-family:'DM Sans',sans-serif;
+}
+
+header {
+  background:#080808;
+  color:white;
+  padding:22px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo {
+  font-family:'Bowlby One SC',sans-serif;
+  font-size:27px;
+  letter-spacing:-1px;
+}
+
+.logo span { color:#35d8c5; }
+
+nav a {
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.hero {
+  background:#101313;
+  color:white;
+  text-align:center;
+  padding:100px 20px 110px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero:before {
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  border:2px solid #35d8c5;
+  border-radius:50%;
+  opacity:.15;
+  left:-120px;
+  top:40px;
+}
+
+.hero small {
+  color:#35d8c5;
+  font-weight:800;
+  letter-spacing:5px;
+}
+
+.hero h1 {
+  font-family:'Bowlby One SC',sans-serif;
+  font-size:clamp(48px,10vw,100px);
+  line-height:1.05;
+  margin:25px 0;
+}
+
+.hero h1 span { color:#35d8c5; }
+
+.hero p {
+  color:#c6c6c6;
+  line-height:1.8;
+  font-size:15px;
+}
+
+.button {
+  display:inline-block;
+  margin-top:30px;
+  padding:16px 30px;
+  background:#35d8c5;
+  color:#080808;
+  font-size:12px;
+  font-weight:800;
+  text-decoration:none;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+.button:hover { background:white; }
+
+.section {
+  padding:75px 7%;
+}
+
+.section-heading {
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.section-heading small {
+  color:#00a995;
+  font-weight:800;
+  letter-spacing:4px;
+}
+
+.section-heading h2 {
+  font-family:'Bowlby One SC',sans-serif;
+  font-size:38px;
+  margin-top:12px;
+}
+
+.categories {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+
+.category {
+  background:#111;
+  color:white;
+  padding:45px 25px;
+  min-height:190px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  border-bottom:5px solid #35d8c5;
+}
+
+.category h3 {
+  font-family:'Bowlby One SC',sans-serif;
+  font-size:23px;
+  margin-bottom:8px;
+}
+
+.category p {
+  color:#bbb;
+  font-size:13px;
+}
+
+.shop {
+  background:#e9eeeb;
+  text-align:center;
+}
+
+.shop p {
+  max-width:520px;
+  margin:12px auto;
+  color:#555;
+  line-height:1.8;
+}
+
+.contact {
+  background:#111;
+  color:white;
+  text-align:center;
+}
+
+.contact h2 {
+  font-family:'Bowlby One SC',sans-serif;
+  font-size:clamp(28px,5vw,46px);
+}
+
+.contact p {
+  color:#bbb;
+  margin-top:15px;
+}
+
+footer {
+  background:#080808;
+  color:#999;
+  padding:25px 7%;
+  text-align:center;
+  font-size:12px;
+}
+
+footer strong { color:#35d8c5; }
+
+@media(max-width:600px) {
+  header { padding:18px 5%; }
+  .logo { font-size:21px; }
+  nav a { margin-left:10px; font-size:10px; }
+  .hero { padding:85px 15px; }
+  .section { padding:55px 6%; }
+}
+</style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">SNEAKER<span>ZONE</span></div>
   <nav>
-    <a href="#collection">COLLECTION</a>
+    <a href="#collection">SHOP</a>
     <a href="#contact">CONTACT</a>
   </nav>
 </header>
 
 <section class="hero">
   <small>WELCOME TO SNEAKERZONE</small>
-  <h1>GOOD KICKS<br>MATTER.</h1>
-  <p>Your next favourite pair starts here.<br>
-  Explore the styles. Find your fit.</p>
-  <a class="button" href="#collection">EXPLORE COLLECTION</a>
+  <h1>GOOD KICKS<br><span>MATTER.</span></h1>
+  <p>Fresh kicks. Timeless styles. Everyday comfort.<br>
+  Find your next favourite pair.</p>
+  <a href="#collection" class="button">EXPLORE THE COLLECTION ↗</a>
 </section>
 
 <section class="section" id="collection">
-  <h2>THE COLLECTION</h2>
-  <p>Fresh styles. Everyday favourites. Your kind of kicks.</p>
+  <div class="section-heading">
+    <small>FIND YOUR STYLE</small>
+    <h2>THE COLLECTION</h2>
+  </div>
 
-  <div class="products">
-    <div class="product">
-      <div class="symbol">👟</div>
-      <h3>New Arrivals</h3>
-      <p>Our latest styles are coming soon.</p>
+  <div class="categories">
+    <div class="category">
+      <h3>THE CLASSICS.</h3>
+      <p>Everyday styles that never miss.</p>
     </div>
-    <div class="product">
-      <div class="symbol">👟</div>
-      <h3>Everyday Classics</h3>
-      <p>Find your next everyday favourite.</p>
+
+    <div class="category">
+      <h3>STREET STYLE.</h3>
+      <p>Make every step count.</p>
     </div>
-    <div class="product">
-      <div class="symbol">👟</div>
-      <h3>Shop Your Style</h3>
-      <p>Get in touch to enquire about available pairs.</p>
+
+    <div class="category">
+      <h3>FRESH DROPS.</h3>
+      <p>Discover your next pair.</p>
     </div>
   </div>
 </section>
 
-<section class="section contact" id="contact">
-  <h2>READY FOR YOUR NEXT PAIR?</h2>
-  <p>Message us on WhatsApp to enquire or place your order.</p>
+<section class="section shop">
+  <div class="section-heading">
+    <small>YOUR NEXT PAIR AWAITS</small>
+    <h2>SHOP SNEAKERZONE</h2>
+  </div>
+  <p>Browse our latest sneaker arrivals and get in touch with us to check available colours, sizes and prices.</p>
   <a class="button" href="https://wa.me/27814262305" target="_blank">
-    CHAT TO US ON WHATSAPP
+    SHOP VIA WHATSAPP ↗
+  </a>
+</section>
+
+<section class="section contact" id="contact">
+  <h2>LET'S TALK KICKS.</h2>
+  <p>Have a question? We're just a message away.</p>
+  <a class="button" href="https://wa.me/27814262305" target="_blank">
+    MESSAGE US
   </a>
 </section>
 
 <footer>
-  SNEAKERZONE · GOOD KICKS MATTER.
+  SNEAKERZONE · <strong>GOOD KICKS MATTER.</strong>
+  <p style="margin-top:8px;">© 2026 SneakerZone. All rights reserved.</p>
 </footer>
 
 </body>
